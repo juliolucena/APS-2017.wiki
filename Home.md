@@ -3,7 +3,7 @@
 
 [Cadastrar Disciplinas](Cadastrar-Disciplinas)
 
-[Cadastrar Turmas](https://github.com/Maxgranado97/BSI-APS2017/wiki/Cadastrar-Turma)
+[Cadastrar Turmas](Cadastrar-Turma)
 
 [Cadastrar Professores](Cadastrar-Professores)
 
