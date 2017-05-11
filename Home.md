@@ -36,5 +36,8 @@
 
 [Efetuar Baixa Mensalidade no Sistema](Efetuar-Baixa-Mensalidade-no-Sistema)
 
+[Escolher Forma de Pagamento](Escolher-Forma-de-Pagamento)
+
+[Imprimir Recibo de Pagamento](Imprimir-Recibo-de-Pagamento)
 
 ## Acadêmico
