@@ -41,3 +41,22 @@
 [Imprimir Recibo de Pagamento](Imprimir-Recibo-de-Pagamento)
 
 ## Acadêmico
+[Efetuar Enturmação dos Alunos](Efetuar-Enturmação-dos-Alunos)
+
+[Incluir Alunos Turmas em Cadastradas](Incluir-Alunos-Turmas-em-Cadastradas)
+
+[Cancelar Enturmação Anterior](Cancelar-enturmação-anterior)
+
+[Cancelar Mensalidades Vinculadas](Cancelar-Mensalidades-Vinculadas)
+
+[Realizar Nova Enturmação](Realizar-Nova-Enturmação)
+
+[Efetuar Digitação De Notas Avaliações](Efetuar-Digitação-De-Notas-Avaliações)
+
+[Efetuar Digitação De Notas Trabalhos](Efetuar-Digitação-De-Notas-Trabalho)
+
+[Lançar as Datas de Trabalhos](Lançar-as-Datas-de-Trabalhos)
+
+[Lançar as Datas de Avaliações](Lançar-as-Datas-de-Avaliações)
+
+[Imprimir Relatórios](Imprimir-Relatórios)
