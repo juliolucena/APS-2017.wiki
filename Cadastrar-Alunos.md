@@ -1,24 +1,23 @@
-## NOME
-{Nome do caso de uso}
-
 ### DESCRIÇÃO
-{Descrição do caso de uso}
+Cadastrar Alunos no Sistema
 
 ### ATORES
-1. {Ator 1}
-2. {Ator 2}
+1. Secretária
+2. Atendentes
 
 ### PRÉ-CONDIÇÕES
-1. {Pré-condição 1}
-2. {Pré-condição 2}
+1. Cadastrar responsável pelo aluno
 
 ### FLUXO PRINCIPAL
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
+1. Usuário acessa o link "Cadastrar Aluno"
+2. Sistema mostra tela de cadastro
+3. Usuário insere os dados do aluno no sistema
+4. Usuário salva as informações
+5. Sistema valida regra de negócio RN1
+6. Sistema informa que está o cadastro foi realizado
 
 ### FLUXOS ALTERNATIVOS
-**Alternativa ao passo 1 - {Passo 1}**
+**Alternativa ao passo 5**
 1. {Passo 1}
 2. {Passo 2}
 3. {Passo 3}
