@@ -1,21 +1,19 @@
-## NOME
-{Nome do caso de uso}
-
 ### DESCRIÇÃO
-{Descrição do caso de uso}
+Cadastrar disciplinas 
 
 ### ATORES
-1. {Ator 1}
-2. {Ator 2}
+1. Secretária
+2. Diretoria
 
 ### PRÉ-CONDIÇÕES
-1. {Pré-condição 1}
-2. {Pré-condição 2}
+1. Possuir turma aberta
+2. Possuir professores disponíveis
 
 ### FLUXO PRINCIPAL
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
+1. Usuário acessa o sistema fazendo login com sua conta
+2. Usuário acessa o link "Cadastrar Disciplinas"
+3. Sistema mostra tela de cadastro de disciplinas
+4. 
 
 ### FLUXOS ALTERNATIVOS
 **Alternativa ao passo 1 - {Passo 1}**
