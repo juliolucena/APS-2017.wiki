@@ -7,8 +7,6 @@
 
 [Cadastrar Professores](Cadastrar-Professores)
 
-[Cadastrar Responsáveis Acadêmicos](Cadastrar-Responsáveis-Acadêmicos)
-
 [Cadastrar Responsáveis Alunos](Cadastrar-Responsáveis-Alunos)
 
 ## Financeiro
