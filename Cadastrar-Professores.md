@@ -25,7 +25,7 @@ Cadastrar os professores
 4. Professor sem matéria cadastrada 
 
 ### ESTRUTURA DE DADOS
-***{Professor}***
+PROFESSOR
 1. {Campo 1}
 2. {Campo 2}
 3. {Campo 3}
