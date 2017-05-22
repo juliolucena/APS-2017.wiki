@@ -1,40 +1,35 @@
-## NOME
-{Nome do caso de uso}
-
 ### DESCRIÇÃO
-{Descrição do caso de uso}
+Cadastrar os professores 
 
 ### ATORES
-1. {Ator 1}
-2. {Ator 2}
+1. Secretária
+2. Diretoria
 
 ### PRÉ-CONDIÇÕES
-1. {Pré-condição 1}
-2. {Pré-condição 2}
+1. Ter curso disponível para o professor atuar
 
 ### FLUXO PRINCIPAL
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
+1. Usuário acessa a tela de login
+2. Usuário realiza login 
+3. Usuário acessa a tela de cadastro de professores
+4. Usuário insere os dados do professor no sistema
+5. Usuário salva as informações 
+6. Sistema valida regra de negócio RN1
+7. Sistema informa que está o cadastro foi realizado
 
 ### FLUXOS ALTERNATIVOS
-**Alternativa ao passo 1 - {Passo 1}**
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
-
-**Alternativa ao passo 3 - {Passo 3}**
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
+**Alternativa ao passo 6**
+1. Usuário não preenche o CPF do professor
+2. Sistema valida RN1
+3. CPF do professor deve conter apenas números
+4. Professor sem matéria cadastrada 
 
 ### ESTRUTURA DE DADOS
-***{Entidade 1}***
+***{Professor}***
 1. {Campo 1}
 2. {Campo 2}
 3. {Campo 3}
 
 ### REGRA DE NEGÓCIO
-1. {Regra 1}
-2. {Regra 2}
-3. {Regra 3}
+1. RN1 - Validar dados do professor (Conferir todos os dados obrigatórios: Nome, CPF, Especialidade)
+
