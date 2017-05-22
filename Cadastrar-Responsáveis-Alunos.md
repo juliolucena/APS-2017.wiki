@@ -17,21 +17,18 @@ Cadastrar os Responsáveis dos alunos
 6. Sistema informa que está o cadastro foi realizado
 
 ### FLUXOS ALTERNATIVOS
-**Alternativa ao passo 1 - {Passo 1}**
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
-
-**Alternativa ao passo 3 - {Passo 3}**
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
+**Alternativa ao passo 5**
+1. Usuário não preenche o CPF do responsável pelo aluno
+2. Sistema valida RN1
+3. CPF deve conter apenas números
+4. Deve conter nome do aluno no cadastro do responsável
 
 ### ESTRUTURA DE DADOS
-***{Entidade 1}***
-1. {Campo 1}
-2. {Campo 2}
-3. {Campo 3}
+RESPONSÁVEL PELO ALUNO
+1. NOME
+2. ENDEREÇO
+3. DADOS PESSOAIS
+4. DADOS DE PAGAMENTO DO ALUNO
 
 ### REGRA DE NEGÓCIO
 1. RN1 - Validar dados do responsável do aluno(Conferir todos os dados obrigatórios: Nome, CPF, Endereço)
