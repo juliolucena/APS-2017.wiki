@@ -26,9 +26,9 @@ Cadastrar os professores
 
 ### ESTRUTURA DE DADOS
 PROFESSOR
-1. {Campo 1}
-2. {Campo 2}
-3. {Campo 3}
+1. NOME
+2. DADOS PESSOAIS
+3. EXPERIENCIA DE MATÉRIA
 
 ### REGRA DE NEGÓCIO
 1. RN1 - Validar dados do professor (Conferir todos os dados obrigatórios: Nome, CPF, Especialidade)
