@@ -26,8 +26,10 @@ Cadastrar Alunos no Sistema
 ALUNO
 1. NOME
 2. ENDEREÇO
-3. DADOS PESSOAIS 
-4. DADOS DE PAGAMENTO
+3. CPF
+4. RG
+5. TELEFONE
+6. DADOS DE PAGAMENTO
 
 ### REGRA DE NEGÓCIO
 1. RN1 - Validar dados do aluno (Conferir todos os dados obrigatórios: Nome, CPF, Endereço)
