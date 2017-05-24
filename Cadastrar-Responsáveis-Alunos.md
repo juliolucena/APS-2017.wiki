@@ -27,8 +27,10 @@ Cadastrar os Responsáveis dos alunos
 RESPONSÁVEL PELO ALUNO
 1. NOME
 2. ENDEREÇO
-3. DADOS PESSOAIS
-4. DADOS DE PAGAMENTO DO ALUNO
+3. CPF
+4. RG
+5. TELEFONE
+6. DADOS DE PAGAMENTO DO ALUNO
 
 ### REGRA DE NEGÓCIO
 1. RN1 - Validar dados do responsável do aluno(Conferir todos os dados obrigatórios: Nome, CPF, Endereço)
