@@ -1,40 +1,27 @@
-## NOME
-{Nome do caso de uso}
-
 ### DESCRIÇÃO
-{Descrição do caso de uso}
+Imprimir o carne de pagamento do aluno
 
 ### ATORES
-1. {Ator 1}
-2. {Ator 2}
+1. Secretária
+2. Diretoria
 
 ### PRÉ-CONDIÇÕES
-1. {Pré-condição 1}
-2. {Pré-condição 2}
+1. Ter um boleto para impressão
+2. Ter um aluno com boleto disponível
 
 ### FLUXO PRINCIPAL
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
+1. Usuário realiza o process de enturmação do aluno
+2. Finalizar o processo de cadastro
+3. Sistema mostra o carne do aluno 
+4. Usuário seleciona a opção de impressão
+5. Sistema imprimi o relatório
 
 ### FLUXOS ALTERNATIVOS
-**Alternativa ao passo 1 - {Passo 1}**
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
-
-**Alternativa ao passo 3 - {Passo 3}**
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
-
-### ESTRUTURA DE DADOS
-***{Entidade 1}***
-1. {Campo 1}
-2. {Campo 2}
-3. {Campo 3}
+**Alternativa ao passo 5**
+1. Usuário não tem impressora instalada
+2. Carne não estar nos formatos desejados
+3. Sistema valida RN1
 
 ### REGRA DE NEGÓCIO
-1. {Regra 1}
-2. {Regra 2}
-3. {Regra 3}
+1. RN1 - Validar se a impressora instalada está ligada e disponível para impressão
+
