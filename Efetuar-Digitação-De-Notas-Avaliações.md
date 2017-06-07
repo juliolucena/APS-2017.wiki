@@ -1,40 +1,30 @@
-## NOME
-{Nome do caso de uso}
-
 ### DESCRIÇÃO
-{Descrição do caso de uso}
+Efetuar o lançamentos das notas das avaliações dos alunos
 
 ### ATORES
-1. {Ator 1}
-2. {Ator 2}
+1. Professores
 
 ### PRÉ-CONDIÇÕES
-1. {Pré-condição 1}
-2. {Pré-condição 2}
+1. Ter avaliações com notas prontas para serem lançadas
+2. Ter alunos com notas
 
 ### FLUXO PRINCIPAL
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
+1. Professor acessa sistema 
+2. Professor lança todas as notas dos alunos
+3. Sistema confirma o lançamento de notas
 
 ### FLUXOS ALTERNATIVOS
-**Alternativa ao passo 1 - {Passo 1}**
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
-
-**Alternativa ao passo 3 - {Passo 3}**
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
+**Alternativa ao passo 2**
+1. Notas poderão ser apenas de 0 até 10
+2. Nenhum campo poderá ficar em branco
+3. Sistema valida RN1
 
 ### ESTRUTURA DE DADOS
-***{Entidade 1}***
-1. {Campo 1}
-2. {Campo 2}
-3. {Campo 3}
+***PROFESSORES***
+1. NOME
+2. MATÉRIA 
+3. BIMESTRE
+4. NOME DA AVALIAÇÃO
 
 ### REGRA DE NEGÓCIO
-1. {Regra 1}
-2. {Regra 2}
-3. {Regra 3}
+1. RN1 - Validar se a nota do aluno é >= 0 e <= do que 10
