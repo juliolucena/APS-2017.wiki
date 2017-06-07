@@ -1,32 +1,27 @@
-## NOME
-{Nome do caso de uso}
-
 ### DESCRIÇÃO
-{Descrição do caso de uso}
+Enviar mensalidades dos alunos por e-mail.
 
 ### ATORES
-1. {Ator 1}
-2. {Ator 2}
+1. Secretária 
+2. Diretoria
 
 ### PRÉ-CONDIÇÕES
-1. {Pré-condição 1}
-2. {Pré-condição 2}
+1. Ter mensalidades para serem enviadas 
+2. Ter uma enturmação
 
 ### FLUXO PRINCIPAL
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
+1. Usuário acessa o link de gerar mensalidades
+2. Sistema mostra tela de mensalidades
+3. Usuário seleciona quais mensalidades vai querer fornecer ao aluno
+4. Usuário seleciona a opção enviar por e-mail
+5. Usuário digita o e-mail do aluno
+6. Sistema envia as mensalidades
 
 ### FLUXOS ALTERNATIVOS
-**Alternativa ao passo 1 - {Passo 1}**
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
-
-**Alternativa ao passo 3 - {Passo 3}**
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
+**Alternativa ao passo 5**
+1. Usuário preenche o e-mail incorreto
+2. Sistema valida RN1
+3. E-mail precisa ser um endereço válido
 
 ### ESTRUTURA DE DADOS
 ***{Entidade 1}***
@@ -35,6 +30,4 @@
 3. {Campo 3}
 
 ### REGRA DE NEGÓCIO
-1. {Regra 1}
-2. {Regra 2}
-3. {Regra 3}
+1. RN1 - Validar endereço de e-mail
