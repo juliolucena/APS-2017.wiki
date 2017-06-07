@@ -22,11 +22,5 @@ Realizar a impressão do relatório de consolidação bancária
 2. Relatório não estar nos formatos desejados
 3. Sistema valida RN1
 
-### ESTRUTURA DE DADOS
-***{Entidade 1}***
-1. {Campo 1}
-2. {Campo 2}
-3. {Campo 3}
-
 ### REGRA DE NEGÓCIO
 1. RN1 - Validar se a impressora instalada está ligada e disponível para impressão
