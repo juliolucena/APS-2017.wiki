@@ -1,12 +1,8 @@
-## NOME
-{Nome do caso de uso}
-
 ### DESCRIÇÃO
-{Descrição do caso de uso}
+Efetuar o cancelamento das mensalidades não pagas
 
 ### ATORES
-1. {Ator 1}
-2. {Ator 2}
+1. Gerência financeira
 
 ### PRÉ-CONDIÇÕES
 1. {Pré-condição 1}
