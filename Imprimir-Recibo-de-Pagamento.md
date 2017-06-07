@@ -1,32 +1,27 @@
-## NOME
-{Nome do caso de uso}
-
 ### DESCRIÇÃO
-{Descrição do caso de uso}
+Imprimir o recibo de pagamento dos boletos
 
 ### ATORES
-1. {Ator 1}
-2. {Ator 2}
+1. Funcionários dos caixas do financeiro
+2. Diretoria
 
 ### PRÉ-CONDIÇÕES
-1. {Pré-condição 1}
-2. {Pré-condição 2}
+1. O aluno ter feito o pagamento da mensalidade
+2. Aluno ter alguma mensalidade para pagar
 
 ### FLUXO PRINCIPAL
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
+1. Usuário efetua a baixa da mensalidade no sistema
+2. Seleciona a forma de pagamento 
+3. Usuário recebe o pagamento do aluno
+4. Sistema mostra que o pagamento foi efetuado
+5. Sistema mostra o recibo de pagamento 
+6. Usuário imprimi o recibo de pagamento 
+7. Sistema imprimi o relatório
 
 ### FLUXOS ALTERNATIVOS
 **Alternativa ao passo 1 - {Passo 1}**
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
-
-**Alternativa ao passo 3 - {Passo 3}**
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
+1. Usuário não tem impressora instalada
+2. Sistema valida RN1
 
 ### ESTRUTURA DE DADOS
 ***{Entidade 1}***
@@ -35,6 +30,4 @@
 3. {Campo 3}
 
 ### REGRA DE NEGÓCIO
-1. {Regra 1}
-2. {Regra 2}
-3. {Regra 3}
+1. RN1 - Validar se a impressora instalada está ligada e disponível para impressão
