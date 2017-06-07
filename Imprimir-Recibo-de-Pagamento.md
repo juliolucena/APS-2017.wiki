@@ -19,7 +19,7 @@ Imprimir o recibo de pagamento dos boletos
 7. Sistema imprimi o relatório
 
 ### FLUXOS ALTERNATIVOS
-**Alternativa ao passo 1 - {Passo 1}**
+**Alternativa ao passo 6**
 1. Usuário não tem impressora instalada
 2. Sistema valida RN1
 
